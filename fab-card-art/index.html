@@ -179,6 +179,7 @@ body { display: flex; flex-direction: column; height: 100vh; }
   flex: 1;
   min-height: 0;
   display: flex;
+  position: relative;
 }
 
 .plot-wrap {
@@ -187,6 +188,7 @@ body { display: flex; flex-direction: column; height: 100vh; }
   min-width: 0;
   overflow: hidden;
   cursor: crosshair;
+  touch-action: none;
 }
 .plot-wrap.dragging { cursor: grabbing; }
 svg#plot { width: 100%; height: 100%; display: block; }
@@ -207,9 +209,45 @@ svg#plot { width: 100%; height: 100%; display: block; }
   overflow-y: auto;
   display: flex;
   flex-direction: column;
+  position: relative;
 }
+.side-panel-close { display: none; }
 @media (max-width: 640px) {
-  .side-panel { display: none; }
+  .side-panel {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    max-height: 70%;
+    border-left: none;
+    border-top: 1px solid var(--hairline);
+    border-radius: 14px 14px 0 0;
+    background: var(--surface-raised);
+    box-shadow: 0 -10px 28px var(--shadow);
+    transform: translateY(100%);
+    transition: transform 0.22s ease;
+    z-index: 5;
+  }
+  .side-panel.open { transform: translateY(0); }
+  .side-panel-empty { display: none; }
+  .side-panel-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: none;
+    background: var(--hairline);
+    color: var(--ink-secondary);
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+  }
 }
 .side-panel-empty {
   margin: auto 0;
@@ -324,14 +362,14 @@ svg#plot { width: 100%; height: 100%; display: block; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .pt, .legend-item { transition: none; }
+  .pt, .legend-item, .side-panel { transition: none; }
 }
 </style>
 
 <div class="app-header">
   <div>
     <h1 class="app-title">The Art of Flesh and Blood, Mapped</h1>
-    <p class="app-sub">Every card's illustration, placed so similar art styles sit near each other &middot; hover a point to see the card, drag to pan, scroll to zoom</p>
+    <p class="app-sub">Every card's illustration, placed so similar art styles sit near each other &middot; tap or hover a point to see the card, drag to pan, scroll or pinch to zoom</p>
   </div>
   <div class="app-stats">
     <div class="stat"><b>2962</b>cards</div>
@@ -369,6 +407,7 @@ svg#plot { width: 100%; height: 100%; display: block; }
   </div>
 
   <div class="side-panel" id="sidePanel">
+    <button class="side-panel-close" id="panelClose" type="button" aria-label="Close preview">&times;</button>
     <div class="side-panel-empty" id="sidePanelEmpty">Hover over a point to display it here.</div>
     <img class="side-panel-img" id="panelImg" alt="" hidden>
     <div class="side-panel-name" id="panelName" hidden></div>
@@ -588,23 +627,74 @@ svg#plot { width: 100%; height: 100%; display: block; }
   }
 
   let dragging = false, lastX = 0, lastY = 0, moved = false;
+
+  const activePointers = new Map();
+  let pinchPrevDist = 0, pinchPrevMid = null;
+  let hadPinchThisGesture = false;
+
+  function pinchState() {
+    const pts = Array.from(activePointers.values());
+    const rect = plotWrap.getBoundingClientRect();
+    const [p0, p1] = pts;
+    return {
+      dist: Math.hypot(p0.x - p1.x, p0.y - p1.y),
+      mx: (p0.x + p1.x) / 2 - rect.left,
+      my: (p0.y + p1.y) / 2 - rect.top,
+    };
+  }
+
+  function endPointer(pointerId) {
+    activePointers.delete(pointerId);
+    if (activePointers.size < 2) { pinchPrevDist = 0; pinchPrevMid = null; }
+    if (activePointers.size === 1) {
+      const remaining = Array.from(activePointers.values())[0];
+      dragging = true;
+      lastX = remaining.x; lastY = remaining.y;
+      plotWrap.classList.add("dragging");
+    } else if (activePointers.size === 0) {
+      dragging = false;
+      hadPinchThisGesture = false;
+      plotWrap.classList.remove("dragging");
+    }
+  }
+
   plotWrap.addEventListener("pointerdown", function (e) {
     // Let clicks on real interactive elements (the attribution badge link)
     // through undisturbed -- capturing the pointer here would redirect its
     // pointerup away from the <a>, silently swallowing the click.
     if (e.target.closest("a, button")) return;
-    dragging = true; moved = false;
-    lastX = e.clientX; lastY = e.clientY;
-    plotWrap.classList.add("dragging");
     plotWrap.setPointerCapture(e.pointerId);
+    activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (activePointers.size >= 2) {
+      dragging = false;
+      hadPinchThisGesture = true;
+      plotWrap.classList.remove("dragging");
+      const p = pinchState();
+      pinchPrevDist = p.dist;
+      pinchPrevMid = { x: p.mx, y: p.my };
+    } else {
+      dragging = true; moved = false;
+      lastX = e.clientX; lastY = e.clientY;
+      plotWrap.classList.add("dragging");
+    }
   });
-  plotWrap.addEventListener("pointerup", function () {
-    dragging = false;
-    plotWrap.classList.remove("dragging");
+  plotWrap.addEventListener("pointerup", function (e) {
+    const hadTwoOrMore = hadPinchThisGesture;
+    endPointer(e.pointerId);
+    if (hadTwoOrMore || e.pointerType === "mouse" || moved) return;
+    if (e.target.closest("a, button")) return;
+    const hit = findNearest(e.clientX, e.clientY);
+    if (hit >= 0) {
+      if (hovered >= 0) circles[hovered].classList.remove("hovered");
+      hovered = hit;
+      circles[hovered].classList.add("hovered");
+      showInPanel(DATA[hit]);
+    } else {
+      clearHover();
+    }
   });
-  plotWrap.addEventListener("pointercancel", function () {
-    dragging = false;
-    plotWrap.classList.remove("dragging");
+  plotWrap.addEventListener("pointercancel", function (e) {
+    endPointer(e.pointerId);
   });
 
   plotWrap.addEventListener("wheel", function (e) {
@@ -624,6 +714,8 @@ svg#plot { width: 100%; height: 100%; display: block; }
   // --- hover: nearest-point (brute force is fine at this N), updates the
   // fixed side panel in place rather than a tooltip that follows the
   // cursor -- steadier to read while scanning a dense scatter.
+  const sidePanel = document.getElementById("sidePanel");
+  const panelClose = document.getElementById("panelClose");
   const panelEmpty = document.getElementById("sidePanelEmpty");
   const panelImg = document.getElementById("panelImg");
   const panelName = document.getElementById("panelName");
@@ -644,9 +736,11 @@ svg#plot { width: 100%; height: 100%; display: block; }
     panelImg.removeAttribute("src");
     panelName.hidden = true;
     panelRows.hidden = true;
+    sidePanel.classList.remove("open");
   }
 
   function showInPanel(d) {
+    sidePanel.classList.add("open");
     panelEmpty.hidden = true;
     if (d.t) {
       panelImg.src = d.t;
@@ -665,19 +759,10 @@ svg#plot { width: 100%; height: 100%; display: block; }
     panelRows.hidden = false;
   }
 
-  plotWrap.addEventListener("pointermove", function (e) {
-    if (dragging) {
-      const dx = e.clientX - lastX, dy = e.clientY - lastY;
-      if (Math.abs(dx) > 2 || Math.abs(dy) > 2) moved = true;
-      tx += dx; ty += dy;
-      lastX = e.clientX; lastY = e.clientY;
-      render();
-      return;
-    }
+  function findNearest(clientX, clientY) {
     const rect = plotWrap.getBoundingClientRect();
-    const mx = (e.clientX - rect.left - tx) / scale;
-    const my = (e.clientY - rect.top - ty) / scale;
-
+    const mx = (clientX - rect.left - tx) / scale;
+    const my = (clientY - rect.top - ty) / scale;
     let best = -1, bestD = Infinity;
     for (let i = 0; i < DATA.length; i++) {
       const d = DATA[i];
@@ -687,18 +772,59 @@ svg#plot { width: 100%; height: 100%; display: block; }
       if (dist < bestD) { bestD = dist; best = i; }
     }
     const hitRadiusPlot = 14 / scale;
-    if (best >= 0 && bestD <= hitRadiusPlot * hitRadiusPlot) {
-      if (best !== hovered) {
+    return (best >= 0 && bestD <= hitRadiusPlot * hitRadiusPlot) ? best : -1;
+  }
+
+  plotWrap.addEventListener("pointermove", function (e) {
+    if (activePointers.has(e.pointerId)) {
+      activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    }
+
+    if (activePointers.size >= 2) {
+      const p = pinchState();
+      if (pinchPrevMid) {
+        tx += p.mx - pinchPrevMid.x;
+        ty += p.my - pinchPrevMid.y;
+      }
+      if (pinchPrevDist > 0) {
+        const factor = p.dist / pinchPrevDist;
+        const newScale = Math.min(40, Math.max(0.3, scale * factor));
+        tx = p.mx - (p.mx - tx) * (newScale / scale);
+        ty = p.my - (p.my - ty) * (newScale / scale);
+        scale = newScale;
+      }
+      pinchPrevDist = p.dist;
+      pinchPrevMid = { x: p.mx, y: p.my };
+      moved = true;
+      render();
+      return;
+    }
+
+    if (dragging) {
+      const dx = e.clientX - lastX, dy = e.clientY - lastY;
+      if (Math.abs(dx) > 2 || Math.abs(dy) > 2) moved = true;
+      tx += dx; ty += dy;
+      lastX = e.clientX; lastY = e.clientY;
+      render();
+      return;
+    }
+    if (e.pointerType !== "mouse") return;
+    const best = findNearest(e.clientX, e.clientY);
+    if (best !== hovered) {
+      if (best >= 0) {
         if (hovered >= 0) circles[hovered].classList.remove("hovered");
         hovered = best;
         circles[hovered].classList.add("hovered");
         showInPanel(DATA[best]);
+      } else {
+        clearHover();
       }
-    } else {
-      clearHover();
     }
   });
-  plotWrap.addEventListener("pointerleave", clearHover);
+  plotWrap.addEventListener("pointerleave", function (e) {
+    if (e.pointerType === "mouse") clearHover();
+  });
+  panelClose.addEventListener("click", clearHover);
   clearHover();
 
   window.addEventListener("resize", fitToView);
