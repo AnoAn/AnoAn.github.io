@@ -10,4 +10,4 @@ original_url: https://tizianosuran.wordpress.com/2019/02/26/guest-at-tuttoggi-gi
 
 Oggi ho parlato per la prima volta in TV delle ricerche che conduco nell'ambito del dottorato presso la SISSA e di altre attività 'extracurriculari'. Ringrazio per l'invito a Tuttoggi Giovani. **Link al video<a href="https://4d.rtvslo.si/arhiv/tuttoggi-giovani/174598326?jwsource=cl" rel="noreferrer noopener" aria-label="here. (opens in a new tab)" target="_blank">.</a>**
 
-<img alt="" src="https://tizianosuran.wordpress.com/wp-content/uploads/2019/02/tog_26-2_2-1.png" />
+<img alt="" src="/assets/uploads/2019/02/tog_26-2_2-1.png" />

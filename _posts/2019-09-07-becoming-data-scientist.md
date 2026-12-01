@@ -13,4 +13,4 @@ Here the link: <a href="https://www.s2ds.org/" target="_blank" rel="noreferrer n
 
 For me it has been 5 intense weeks of getting up early in the morning to write the thesis and then going to complete a wonderful project made of Python, SQL, Machine Learning and teamwork with other PhDs (and now friends) from all over Europe.
 
-<img alt="" src="https://tizianosuran.wordpress.com/wp-content/uploads/2019/09/s2ds-certificate-suran-pic.png" />
+<img alt="" src="/assets/uploads/2019/09/s2ds-certificate-suran-pic.png" />

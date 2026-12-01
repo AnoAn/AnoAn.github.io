@@ -18,4 +18,4 @@ Ammetto che nel farlo ho scoperto un bel po' di personaggi che prima non conosce
 
 Oppure **cliccate sull'immagine**:
 
-<a href="https://public.tableau.com/app/profile/tiziano5832/viz/PersonaggiitalianinotidiIstriaQuarneroeDalmazia/PersonaggiitalianinotiIstriaQuarneroDalmazia"><img alt="" src="https://tizianosuran.wordpress.com/wp-content/uploads/2022/08/copertina-italiani-noti.png" /></a>
+<a href="https://public.tableau.com/app/profile/tiziano5832/viz/PersonaggiitalianinotidiIstriaQuarneroeDalmazia/PersonaggiitalianinotiIstriaQuarneroDalmazia"><img alt="" src="/assets/uploads/2022/08/copertina-italiani-noti.png" /></a>
