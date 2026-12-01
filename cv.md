@@ -11,9 +11,8 @@ PhD-trained Senior Data Scientist and Tech Lead with 7 years building machine le
 ### Senior Data Scientist (Tech Lead), Globant
 <p class="meta">Italy, remote &middot; February 2026 to present</p>
 
-- Architected and built an end-to-end AI system that classifies incident reports, owning design, implementation and integration with the client's data and applications.
-- Lead a distributed team of 5 across time zones on an AI-powered anomaly detection platform, combining technical leadership with sprint planning and stakeholder communication.
-- Took technical ownership of an inherited AI compliance solution that recommends resolutions to vendor deviations by retrieving precedent from historical documentation, stabilising delivery and improving reliability.
+- Design and deliver production AI solutions for enterprise clients, from solution architecture to integration with existing systems.
+- Lead a distributed, multi-time-zone team, combining technical leadership with delivery planning and stakeholder communication.
 
 ### Creator and Developer, [FaB Insights](https://www.fabinsights.net)
 <p class="meta">June 2025 to present</p>
@@ -67,7 +66,9 @@ PhD-trained Senior Data Scientist and Tech Lead with 7 years building machine le
 
 **Data science:** classification, regression, clustering, NLP, feature engineering, network analysis, statistical inference
 
-**GenAI:** RAG, prompt engineering, evaluation, observability and monitoring
+**GenAI:** RAG, LLM agents and tool use (MCP), prompt and context engineering, evaluation, observability and monitoring
+
+**AI-assisted development:** agentic coding workflows with AI coding assistants, spec-driven development, AI-assisted code review and testing
 
 **Data and ML engineering:** model deployment, training pipelines, data and model versioning, ETL/ELT
 
