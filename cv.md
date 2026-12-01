@@ -19,6 +19,7 @@ PhD-trained Senior Data Scientist and Tech Lead with 7 years building machine le
 
 - Built a production data service that ingests about 5,000 competitive card game matches a day into a self-hosted PostgreSQL warehouse through serverless Azure Functions. It is the largest openly available dataset for the game.
 - Engineered a two-tier distribution layer: scheduled snapshots on Azure Blob Storage plus a public JSON API served from a replica, isolating reads from ingestion.
+- Building FaB Judge Companion (private beta), an AI rules assistant: a tool-using RAG agent (LangGraph, FastAPI, Azure OpenAI on Azure Container Apps) that retrieves over the comprehensive rules, release notes and card database. It is evaluated with a gold set, RAGAS metrics and an agent benchmark built from hard community-debated rulings.
 - Publish data-driven metagame analyses for players and content creators, with infrastructure costs covered by community contributions.
 
 ### Senior Data Scientist, Mamacrowd
@@ -66,7 +67,7 @@ PhD-trained Senior Data Scientist and Tech Lead with 7 years building machine le
 
 **Data science:** classification, regression, clustering, NLP, feature engineering, network analysis, statistical inference
 
-**GenAI:** RAG, LLM agents and tool use (MCP), prompt and context engineering, evaluation, observability and monitoring
+**GenAI:** RAG, LLM agents and tool use, prompt and context engineering, evaluation, observability and monitoring
 
 **AI-assisted development:** agentic coding workflows with AI coding assistants, spec-driven development, AI-assisted code review and testing
 
@@ -74,7 +75,7 @@ PhD-trained Senior Data Scientist and Tech Lead with 7 years building machine le
 
 **Engineering:** system design, TDD, versioning, containerisation
 
-**Tools:** PostgreSQL, MongoDB, AWS (Lambda, S3, SQS, MWAA), Azure Functions, DVC, MLflow, FastAPI, Docker, Airflow, Prefect, Tableau, Grafana
+**Tools:** LangGraph, PostgreSQL, MongoDB, AWS (Lambda, S3, SQS, MWAA), Azure Functions, DVC, MLflow, FastAPI, Docker, Airflow, Prefect, Tableau, Grafana
 
 **Libraries:** scikit-learn, XGBoost, pandas, NumPy, SciPy, PyTorch, TensorFlow, Keras, NLTK, LangChain, NetworkX
 
