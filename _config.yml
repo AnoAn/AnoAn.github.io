@@ -4,6 +4,7 @@ url: "https://tizianosuran.com"
 author: Tiziano Suran
 tagline: "AI Engineer & Tech Lead"
 lang: en
+look: modern
 timezone: Europe/Rome
 permalink: /blog/:year/:month/:title/
 markdown: kramdown

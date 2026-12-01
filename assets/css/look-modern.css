@@ -1,0 +1,72 @@
+/* Modern look: dark-first, soft aurora glow, Inter + mono labels */
+@font-face { font-family: "Inter"; src: url("../fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "JetBrains Mono"; src: url("../fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+
+:root {
+  --bg: #f7f7fb; --fg: #12131a; --muted: #5d6070; --line: #e3e4ee;
+  --accent: #5b4bff; --accent-2: #00b3c7; --card: rgba(255,255,255,.75); --tag-bg: #ecebff;
+  --glow-1: rgba(91,75,255,.18); --glow-2: rgba(0,179,199,.14);
+  --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0b0c12; --fg: #eceef6; --muted: #9a9db0; --line: #23253a;
+          --accent: #9d8cff; --accent-2: #3fd8e8; --card: rgba(22,24,38,.7); --tag-bg: #1d1b3a;
+          --glow-1: rgba(120,100,255,.28); --glow-2: rgba(0,200,220,.16); }
+}
+
+body {
+  font-size: 17px; line-height: 1.7;
+  background:
+    radial-gradient(900px 420px at 15% -80px, var(--glow-1), transparent 70%),
+    radial-gradient(700px 380px at 95% 0, var(--glow-2), transparent 70%),
+    var(--bg);
+  background-attachment: fixed;
+}
+body::before {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: -1;
+  background-image: radial-gradient(var(--line) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: linear-gradient(to bottom, #000, transparent 60%);
+  -webkit-mask-image: linear-gradient(to bottom, #000, transparent 60%);
+}
+main.wrap { padding-top: 64px; }
+a { color: var(--accent); text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+
+.site-header { position: sticky; top: 0; z-index: 10; border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--bg) 72%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.brand { font-family: var(--mono); font-weight: 400; font-size: 15px; letter-spacing: .02em; }
+.brand::before { content: "~/"; color: var(--accent); }
+nav a { font-weight: 500; position: relative; }
+nav a[aria-current="page"]::after { content: ""; position: absolute; left: 0; right: 0; bottom: -15px; height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2)); border-radius: 2px; }
+
+h1, h2, h3 { letter-spacing: -0.025em; }
+h1 { font-size: 40px; font-weight: 800; }
+.hero h1, .page > h1, .post > h1 {
+  background: linear-gradient(100deg, var(--fg) 30%, var(--accent) 75%, var(--accent-2));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+main { counter-reset: sec; }
+main > h2, .page > h2 { counter-increment: sec; font-size: 24px; font-weight: 700; }
+main > h2::before, .page > h2::before {
+  content: counter(sec, decimal-leading-zero) " /"; display: block; margin-bottom: 4px;
+  font: 400 13px/1 var(--mono); letter-spacing: .08em; color: var(--accent);
+}
+.lede { color: var(--muted); }
+.hero img { padding: 3px; background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  box-shadow: 0 10px 40px var(--glow-1); }
+
+.card { position: relative; border-radius: 14px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--accent) 55%, var(--line));
+  box-shadow: 0 14px 40px -12px var(--glow-1); }
+.card h3 a::after { content: " \2197"; color: var(--accent); font-weight: 400; }
+.tag { font-family: var(--mono); color: var(--accent); }
+.meta { font-family: var(--mono); font-size: 13px; letter-spacing: .02em; }
+.links a { font-weight: 500; }
+.post-list li { border-bottom-style: dashed; }
+code { font-family: var(--mono); font-size: 14px; }
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }
+@media (max-width: 560px) { h1 { font-size: 32px; } }

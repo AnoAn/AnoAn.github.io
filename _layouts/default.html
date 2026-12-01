@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% if site.look %}<link rel="stylesheet" href="{{ '/assets/css/look-' | append: site.look | append: '.css' | relative_url }}">{% endif %}
   {% seo %}
   {% feed_meta %}
 </head>
-<body>
+<body class="look-{{ site.look | default: 'plain' }}">
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="{{ '/' | relative_url }}">Tiziano Suran</a>
@@ -26,5 +27,10 @@
       <p class="muted">&copy; {{ 'now' | date: '%Y' }} Tiziano Suran &middot; Trieste, Italy</p>
     </div>
   </footer>
+  <script>
+    document.querySelectorAll('a[href^="http"]').forEach(function (a) {
+      if (a.hostname !== location.hostname) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+    });
+  </script>
 </body>
 </html>
