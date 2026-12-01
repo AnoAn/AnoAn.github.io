@@ -1,5 +1,35 @@
-theme: jekyll-theme-minimal
 title: Tiziano Suran
-logo: assets/img/ano_profile_pic_circle.jpg
-theme: jekyll-theme-minimal
-description: Bookmark this to keep an eye on my project updates!
+description: Senior Data Scientist with a PhD in Cognitive Neuroscience. I build end-to-end data and AI products, and write data-driven analysis of the Flesh and Blood card game.
+url: "https://anoan.github.io"
+author: Tiziano Suran
+lang: en
+timezone: Europe/Rome
+permalink: /blog/:year/:month/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  parse_block_html: false
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+social:
+  name: Tiziano Suran
+  links:
+    - https://www.linkedin.com/in/tizianosuran
+    - https://github.com/AnoAn
+    - https://x.com/tiziano_suran
+    - https://medium.com/@tiziano.suran
+twitter:
+  username: tiziano_suran
+image: /assets/img/ano_profile_pic_circle.jpg
+nav:
+  - { title: Home, url: / }
+  - { title: CV, url: /cv/ }
+  - { title: Research, url: /research/ }
+  - { title: Writing, url: /blog/ }
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
