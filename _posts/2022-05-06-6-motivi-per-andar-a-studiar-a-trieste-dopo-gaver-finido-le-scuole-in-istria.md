@@ -11,7 +11,7 @@ tags: []
 
 [Link alla versione in italiano](/blog/2022/05/6-motivi-per-studiare-a-trieste-dopo-le-superiori-in-istria/)
 
-<img alt="" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Frontemare_di_Trieste.jpg/1920px-Frontemare_di_Trieste.jpg" />
+<img alt="Il lungomare di Trieste" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Frontemare_di_Trieste.jpg/1920px-Frontemare_di_Trieste.jpg" />
 
 Ariva per tuti i giovani istriani el momento de sceglier cosa far dopo el diploma. Tra le tante domande che un se fa xe se andar a studiar avanti o no, cosa studiar, ma anche dove studiar. Nel 2010 me le son fatte mi ste domande, e tornando indrio, se xe qualcosa che cambieria, de sicuro non xe el dove. E cusi, a distanza de circa 10 anni, ve conto perché penso che per i giovani istriani Trieste xe ancora una otima scelta.
 
@@ -19,7 +19,7 @@ Ariva per tuti i giovani istriani el momento de sceglier cosa far dopo el diplom
 
 Ai miei tempi iero combatudo tra Trieste e Zagabria, e gavevo in testa che la distanza da casa sia più o meno la stessa. Non perché non savevo usar Google Maps, ma perché quel doppio confin con Trieste faseva sembrar le distanza più o meno uguali. Niente de più sbagliado. Oltre che col tempo el doppio confin xe diventado 1, e che tra non molto non sarà gnanche più, Trieste non xe mai stada cusi vicina. Beh, i podesi meter a posto la strada tra el atuale confin e Capodistria, ma quela xe un’altra storia.
 
-<img alt="" src="https://upload.wikimedia.org/wikipedia/it/thumb/8/8a/Istriacollegamenti.png/260px-Istriacollegamenti.png" />
+<img alt="Mappa dell’Istria con i collegamenti verso Trieste" src="https://upload.wikimedia.org/wikipedia/it/thumb/8/8a/Istriacollegamenti.png/260px-Istriacollegamenti.png" />
 In pratica no ghe xe carta de l'Istria in cui no se vedi Trieste
 
 Per chi ghe piasi non star tropo tempo lontan de casa, nisun ve vieta de tornar ogni fine settimana (ma ve digo mi che dopo un poco ve vegnerà voia de star un po’ per i cavoli vostri a Trieste). Inoltre ghe xe gente che fa su e zo ogni giorno dall’ Istria, ma se pensè che nelle grandi città come Milano, certi se fa 1 ora de viaggio in andata e anche ritorno dal lavoro, la cosa non xe cusi assurda, anzi.
@@ -32,7 +32,7 @@ No, non parlo (solo) del italian, parlo del dialeto. In tanti quando va a Triest
 
 La region Friuli Venezia Giulia ofri borse de studio e allogi per studenti universitari. Vien assegnade in base al reddito de la famiglia e in base ai voti, e le xe sia per chi ga la citadinanza italiana sia per chi no la ga. L’importo massimo de la borsa aggira sui 5200€ all’anno, che varia a seconda de la propria situazion economica e anche se un fa el pendolare o vivi “fuori sede” (non con mama e paci).
 
-<img alt="" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Casa_dello_studente_erdisu_trieste.jpg/1280px-Casa_dello_studente_erdisu_trieste.jpg" width="281" height="210" />
+<img alt="Edificio della casa dello studente a Trieste" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Casa_dello_studente_erdisu_trieste.jpg/1280px-Casa_dello_studente_erdisu_trieste.jpg" width="281" height="210" />
 Uno dei edifici de la casa dello studente
 
 Le borse xe rinovabili ogni anno e no cori eser i migliori de la clase per ciaparle, ma qualche bel voto no saria mal gaver una volta che se inizia! I alloggi universiari xe anche una otima opzion per viver a pieno el campus, e xe el posto ideale per far nove amicizie anche al de fora del proprio corso de studi.  
@@ -52,7 +52,7 @@ La presenza de giovani grazie anche a l'università fa sì che a Trieste de cosa
 
 Questa val un po’ per quasi tute le università, ma Trieste ga un bel po’ de convenzioni al interno del programa Erasmus, che permeti ai studenti de trascorrer periodi de studio da 6+ mesi in altre università al estero, con tanto de borsa de studio a supportar le spese. Anche qua no cori eser i meio de la classe per andar – ok, per certe mete ‘molto ambite’ un po’ sì – ma in genere de post ghe ne xe.
 
-<img alt="" src="https://upload.wikimedia.org/wikipedia/en/thumb/9/90/Erasmus_logo.svg/1200px-Erasmus_logo.svg.png" width="216" height="258" />
+<img alt="Logo del programma Erasmus" src="https://upload.wikimedia.org/wikipedia/en/thumb/9/90/Erasmus_logo.svg/1200px-Erasmus_logo.svg.png" width="216" height="258" />
 
 Mi durante i miei studi de Erasmus ne go fatti ben 2, el primo in Austria e el secondo in Olanda, per un totale, tra triennale e magistrale, de 1 anno e mezzo in giro per l’Europa. Oviamente le mete varia da un corso de studi al altro.
 

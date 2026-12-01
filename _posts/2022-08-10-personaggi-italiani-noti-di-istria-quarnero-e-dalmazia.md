@@ -17,4 +17,4 @@ Ammetto che nel farlo ho scoperto un bel po' di personaggi che prima non conosce
 
 Oppure **cliccate sull'immagine**:
 
-<a href="https://public.tableau.com/app/profile/tiziano5832/viz/PersonaggiitalianinotidiIstriaQuarneroeDalmazia/PersonaggiitalianinotiIstriaQuarneroDalmazia"><img alt="" src="/assets/uploads/2022/08/copertina-italiani-noti.png" /></a>
+<a href="https://public.tableau.com/app/profile/tiziano5832/viz/PersonaggiitalianinotidiIstriaQuarneroeDalmazia/PersonaggiitalianinotiIstriaQuarneroDalmazia"><img alt="Anteprima della pagina interattiva: mappa di Istria, Quarnero e Dalmazia con i luoghi di nascita, elenco dei personaggi e pagina Wikipedia del personaggio selezionato" src="/assets/uploads/2022/08/copertina-italiani-noti.png" /></a>

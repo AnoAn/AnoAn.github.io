@@ -11,7 +11,7 @@ tags: ["Orientamento", "studio", "trieste", "università"]
 
 [Link a la version in istroveneto](/blog/2022/05/6-motivi-per-andar-a-studiar-a-trieste-dopo-gaver-finido-le-scuole-in-istria/)
 
-<img alt="" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Frontemare_di_Trieste.jpg/1920px-Frontemare_di_Trieste.jpg" />
+<img alt="Il lungomare di Trieste" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Frontemare_di_Trieste.jpg/1920px-Frontemare_di_Trieste.jpg" />
 
 Arriva per tuti i giovani istriani il momento di scegliere la strada da intraprendere dopo il diploma. Tra le tante domande che uno si pone c'è il se andare a studiare o meno, cosa studiare, ma anche dove studiare. Nel 2010 me le sono poste io queste domande, e, tornando indietro, se c'è qualcosa che cambierei, di sicuro non è il 'dove'. E così, a distanza di circa 10 anni, vi racconto perché penso che per i giovani istriani interessati a proseguire i propri studi, Trieste è ancora un'ottima scelta.
 
@@ -19,7 +19,7 @@ Arriva per tuti i giovani istriani il momento di scegliere la strada da intrapre
 
 Ai miei tempi ero combattuto tra Trieste e Zagabria, e avevo in testa che la distanza da casa fosse più o meno la stessa. Non perché non sapevo usare Google Maps, ma perché quel doppio confine con Trieste faceva sembrare mentalmente le distanze più o meno uguali. Niente di più sbagliato! Oltre che col tempo il doppio confine è diventato uno, e che tra non molto (spero), anche quello verrà abolito, Trieste non è mai stata cosi vicina. Beh, potrebbero sistemare il tratto tra l'attuale confine e Capodistria, magari facendovi arrivare l'autostrada, ma quella è un’altra storia.
 
-<img alt="" src="https://upload.wikimedia.org/wikipedia/it/thumb/8/8a/Istriacollegamenti.png/260px-Istriacollegamenti.png" />
+<img alt="Mappa dell’Istria con i collegamenti verso Trieste" src="https://upload.wikimedia.org/wikipedia/it/thumb/8/8a/Istriacollegamenti.png/260px-Istriacollegamenti.png" />
 In pratica non c'è cartina dell'Istria in cui no si veda anche Trieste
 
 Per coloro ai quali piace non stare per troppo tempo lontano da casa, nessuno vi vieta di tornarvi ogni fine settimana (ma vi assicuro che dopo un po' preferirete trascorrere un po’ di tempo per i cavoli vostri a Trieste). Inoltre c'è chi fa su e giù ogni giorno dall’Istria, ma se pensate che nelle grandi città come Milano c'è chi si fa 1 ora di viaggio in andata e anche in ritorno dal lavoro, la cosa non è così assurda. Consiglio comunque di trovarvi una sistemazione a Trieste, magari assieme ad amici (oppure sotto vi riporto un'altra opzione).
@@ -35,7 +35,7 @@ La regione Friuli Venezia Giulia offre borse di studio e alloggi per studenti un
 Le borse sono rinnovabili ogni anno e non serve essere i migliori della classe per diventarne beneficiario, ma qualche bel voto non sarebbe male avercelo una volta sostenuti i primi esami! Gli alloggi universitari sono anche un'ottima opzione per viver appieno il campus, ed è il posto ideale per far nove amicizie al di fuori del proprio corso de studi.  
 Qui il link al sito con tutte le info: <a href="http://www.ardiss.fvg.it/" rel="noreferrer noopener" target="_blank">http://www.ardiss.fvg.it</a>
 
-<img alt="" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Casa_dello_studente_erdisu_trieste.jpg/1280px-Casa_dello_studente_erdisu_trieste.jpg" width="281" height="210" />
+<img alt="Edificio della casa dello studente a Trieste" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Casa_dello_studente_erdisu_trieste.jpg/1280px-Casa_dello_studente_erdisu_trieste.jpg" width="281" height="210" />
 Uno degli edifici della casa dello studente.
 
 ### 4 - La burocrazia alla fine non è così complicata
@@ -54,7 +54,7 @@ Questa vale un po’ per quasi tutte le università, ma Trieste ha un bel po’ 
 
 Nel mio caso, tra triennale e magistrale, di Erasmus ne ho fatti ben 2, il primo in Austria e il secondo in Olanda, per un totale, di 1 anno e mezzo in giro per l’Europa. Ovviamente le mete variano da un corso di studi all'altro. Per farvi un'idea, <a href="https://www2.units.it/internationalia/moduli/DESTINAZIONI%20A%20BANDO%202022_2023.pdf" rel="noreferrer noopener" target="_blank"><strong>qui</strong></a> trovate la lista con le destinazioni Erasmus dell'anno accademico in corso.
 
-<img alt="" src="https://upload.wikimedia.org/wikipedia/en/thumb/9/90/Erasmus_logo.svg/1200px-Erasmus_logo.svg.png" width="216" height="258" />
+<img alt="Logo del programma Erasmus" src="https://upload.wikimedia.org/wikipedia/en/thumb/9/90/Erasmus_logo.svg/1200px-Erasmus_logo.svg.png" width="216" height="258" />
 
 ------------------------------------------------------------------------
 
