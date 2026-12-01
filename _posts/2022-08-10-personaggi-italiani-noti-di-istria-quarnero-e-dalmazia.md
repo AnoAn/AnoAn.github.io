@@ -1,11 +1,10 @@
 ---
 layout: post
 title: "Personaggi italiani noti di Istria, Quarnero e Dalmazia"
-date: 2022-08-10 21:44:28
+date: 2022-08-10 12:00:00 +0100
 lang: it
 categories: ["News"]
 tags: []
-original_url: https://tizianosuran.wordpress.com/2022/08/10/personaggi-italiani-noti-di-istria-quarnero-e-dalmazia/
 ---
 
 Condivido una pagina interattiva realizzata in collaborazione con [Mosaico Istriano](https://www.facebook.com/mosaicoistriano/) e con il <a href="https://www.facebook.com/ConsiglioCNIIstria" rel="noreferrer noopener" target="_blank">Consiglio della minoranza nazionale italiana autoctona della Regione istriana</a>.

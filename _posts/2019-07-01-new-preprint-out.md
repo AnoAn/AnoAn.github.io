@@ -1,11 +1,10 @@
 ---
 layout: post
 title: "Research article: Electrophysiological Correlates of Social Group Representations in Affective Priming"
-date: 2019-07-01 00:24:09
+date: 2019-07-01 12:00:00 +0100
 lang: en
 categories: ["Journal articles", "Science"]
 tags: ["eeg", "preprint", "research"]
-original_url: https://tizianosuran.wordpress.com/2019/07/01/new-preprint-out/
 ---
 
 ## <a href="https://psyarxiv.com/kewu5/" target="_blank" rel="noreferrer noopener">Link to full article</a>

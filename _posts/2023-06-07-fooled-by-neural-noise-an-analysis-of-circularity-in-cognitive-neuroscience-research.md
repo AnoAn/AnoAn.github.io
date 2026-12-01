@@ -1,11 +1,10 @@
 ---
 layout: post
 title: "Fooled by Neural Noise: an analysis of circularity in Cognitive Neuroscience research"
-date: 2023-06-07 13:20:58
+date: 2023-06-07 12:00:00 +0100
 lang: en
 categories: ["Data Science", "Science"]
 tags: ["monte carlo", "neuroscience", "python", "research"]
-original_url: https://tizianosuran.wordpress.com/2023/06/07/fooled-by-neural-noise-an-analysis-of-circularity-in-cognitive-neuroscience-research/
 ---
 
 Have you ever come across research studies that claim to find astonishing connections between the human brain and various behaviors or traits? While these findings may initially captivate our attention, it's essential to examine the methodology behind such studies closely. In the realm of cognitive neuroscience, a field that delves into understanding the relationship between the brain and behavior, a common pitfall known as circular analysis can lead to misleading results. Circular analysis occurs when researchers inadvertently use the same data to both identify areas of brain activity and establish correlations with behavioral measures. This practice not only risks inflating the significance of results but also undermines the reliability and validity of the findings. In this article, we'll explore the perils of circular analysis in cognitive neuroscience and shed light on why it's crucial to implement robust research practices to avoid misleading conclusions.

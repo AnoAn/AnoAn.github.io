@@ -1,11 +1,10 @@
 ---
 layout: post
 title: "Research article: The contribution of the left inferior frontal gyrus in affective processing of social groups"
-date: 2019-03-29 12:16:10
+date: 2019-03-29 12:00:00 +0100
 lang: en
 categories: ["Journal articles"]
 tags: ["neuroscience", "research"]
-original_url: https://tizianosuran.wordpress.com/2019/03/29/new-paper-in-cognitive-neuroscience/
 ---
 
 # [Link to full article](https://doi.org/10.1080/17588928.2019.1593127)

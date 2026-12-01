@@ -1,11 +1,10 @@
 ---
 layout: post
 title: "6 motivi per andar a studiar a Trieste dopo gaver finido le scuole in Istria"
-date: 2022-05-06 23:20:13
+date: 2022-05-06 12:00:00 +0100
 lang: it
 categories: []
 tags: []
-original_url: https://tizianosuran.wordpress.com/6-motivi-per-andar-a-studiar-a-trieste-dopo-gaver-finido-le-scuole-in-istria/
 ---
 
 #### ...e che volesi gaver savudo quando me aprestavo a iniziar i studi

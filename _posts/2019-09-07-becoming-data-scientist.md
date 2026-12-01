@@ -1,11 +1,10 @@
 ---
 layout: post
 title: "Science to Data Science (S2DS) in London"
-date: 2019-09-07 18:00:06
+date: 2019-09-07 12:00:00 +0100
 lang: en
 categories: ["News"]
 tags: []
-original_url: https://tizianosuran.wordpress.com/2019/09/07/becoming-data-scientist/
 ---
 
 <a href="https://s2ds.org/" rel="noreferrer noopener" target="_blank">S2DS</a> is Europe’s largest data science training programme. Five weeks of intensive, project-based training turning exceptional analytical PhDs and MScs into Data Scientists. To all the PhDs interested in applying their skills to non-academic sectors, grow as Data Scientists, build a network and ultimately make the transition, this is an experience I can highly recommend.  

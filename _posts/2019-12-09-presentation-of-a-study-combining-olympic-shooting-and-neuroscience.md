@@ -1,11 +1,10 @@
 ---
 layout: post
 title: "Cognitive neuroscience in Olympic shooting"
-date: 2019-12-09 18:26:18
+date: 2019-12-09 12:00:00 +0100
 lang: en
 categories: ["Presentations", "Science", "Sports", "Videos"]
 tags: ["neuroscience", "olympic shooting", "SISSA", "sport", "talk"]
-original_url: https://tizianosuran.wordpress.com/2019/12/09/presentation-of-a-study-combining-olympic-shooting-and-neuroscience/
 ---
 
 Becoming an Olympic athlete requires countless hours of daily practice to master every single aspect of one’s discipline. This can make even the most difficult movements become automatic, leading to an excellent performance without much cognitive effort. Though imperceptible to the eyes of an external observer, the sportsman often oscillates between an effortless automatic state to a more effortful and controlled one, especially during important competitions.

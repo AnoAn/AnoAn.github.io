@@ -1,11 +1,10 @@
 ---
 layout: post
 title: "The Data Science training in Cognitive Neuroscience research"
-date: 2022-05-22 22:46:50
+date: 2022-05-22 12:00:00 +0100
 lang: en
 categories: ["Orientamento", "Science"]
 tags: ["cognitive neuroscience"]
-original_url: https://tizianosuran.wordpress.com/2022/05/22/the-data-science-training-in-cognitive-neuroscience-research/
 ---
 
 While completing a graduate program opens the doors towards an academic career, many prefer to take their skills to the private sector, attracted by exciting new problems to tackle and sometimes also by better career prospects. Lately, one of the most sought after paths for such profiles is that of the Data Scientist. However, not all graduate programs offer the same training when it comes to data. Having noticed an abundance of data professionals coming from other academic disciplines, and a general idea that their study programs offer a better preparation for such role, I felt the need to publicise the currently underrepresented category of data professionals coming from Cognitive Neuroscience (CNS).
