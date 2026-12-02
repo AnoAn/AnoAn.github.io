@@ -6,6 +6,7 @@
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   {% if site.look %}<link rel="stylesheet" href="{{ '/assets/css/look-' | append: site.look | append: '.css' | relative_url }}">{% endif %}
+  {% if page.hidden %}<meta name="robots" content="noindex">{% endif %}
   {% seo %}
   {% feed_meta %}
 </head>

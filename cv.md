@@ -4,7 +4,7 @@ title: CV
 permalink: /cv/
 ---
 
-PhD-trained Senior Data Scientist and Tech Lead with 7 years building machine learning systems and data products across fintech, venture capital and global consulting. I bring research-grade rigour in measurement and experimental design to production systems, from forecasting and predictive models to LLM-powered workflows, and I lead cross-functional teams that turn AI roadmaps into working pipelines and evaluation frameworks.
+AI Engineer and Tech Lead with a PhD in cognitive neuroscience and 7 years building machine learning systems and data products across venture capital, fintech and enterprise consulting. I design and ship LLM and ML systems, from RAG agents and classification pipelines to forecasting models, and I bring research-grade rigour to evaluating whether they actually work. I enjoy leading cross-functional teams that turn AI roadmaps into production systems.
 
 ## Experience
 
@@ -20,7 +20,7 @@ PhD-trained Senior Data Scientist and Tech Lead with 7 years building machine le
 - Built a production data service that ingests about 5,000 competitive card game matches a day into a self-hosted PostgreSQL warehouse through serverless Azure Functions. It is the largest openly available dataset for the game.
 - Engineered a two-tier distribution layer: scheduled snapshots on Azure Blob Storage plus a public JSON API served from a replica, isolating reads from ingestion.
 - Building FaB Judge Companion (private beta), an AI rules assistant: a tool-using RAG agent (LangGraph, FastAPI, Azure OpenAI on Azure Container Apps) that retrieves over the comprehensive rules, release notes and card database. It is evaluated with a gold set, RAGAS metrics and an agent benchmark built from hard community-debated rulings.
-- Publish data-driven metagame analyses for players and content creators, with infrastructure costs covered by community contributions.
+- Publish data-driven metagame analyses for players and content creators.
 
 ### Senior Data Scientist, Mamacrowd
 <p class="meta">Milan, remote &middot; September 2023 to February 2026</p>

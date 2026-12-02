@@ -3,6 +3,8 @@ layout: post
 title: "6 motivi per studiare a Trieste dopo le superiori in Istria"
 date: 2022-05-02 12:00:00 +0100
 lang: it
+hidden: true
+sitemap: false
 categories: ["In italiano", "Istria"]
 tags: ["Orientamento", "studio", "trieste", "università"]
 ---

@@ -3,6 +3,8 @@ layout: post
 title: "6 motivi per andar a studiar a Trieste dopo gaver finido le scuole in Istria"
 date: 2022-05-06 12:00:00 +0100
 lang: it
+hidden: true
+sitemap: false
 categories: []
 tags: []
 ---
