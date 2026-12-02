@@ -65,3 +65,29 @@ td, th { border: 1px solid var(--line); padding: 6px 10px; }
 
 .site-footer { border-top: 1px solid var(--line); padding: 24px 0 32px; font-family: var(--sans); font-size: 14px; }
 .site-footer p { margin: 4px 0 0; }
+
+.hero .role { font-size: 18px; font-weight: 600; margin: 0 0 8px; color: var(--accent); }
+.hero .location { margin: 10px 0 0; font-size: 15px; }
+.cards.stack { grid-template-columns: 1fr; }
+.card .kicker { margin: 0 0 4px; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.card ul { margin: 8px 0 0; padding-left: 20px; }
+.card li + li { margin-top: 4px; }
+.card > p:last-child { margin-bottom: 0; }
+.cards.principles { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.card li { color: var(--muted); font-size: 16px; }
+.code-card { margin: 36px 0 8px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden; }
+.code-bar { display: flex; align-items: center; gap: 6px; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.code-bar span { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
+.code-bar em { margin-left: 8px; font-style: normal; font-size: 13px; color: var(--muted); font-family: var(--mono, ui-monospace, monospace); }
+.code-card pre { margin: 0; padding: 16px 18px; overflow-x: auto; background: none; border: 0; font-size: 14px; line-height: 1.6; }
+.code-card code { font-family: var(--mono, ui-monospace, monospace); background: none; padding: 0; color: var(--fg); }
+.code-card .k { color: var(--accent); }
+.code-card .s { color: var(--accent-2, var(--accent)); }
+.cursor { display: inline-block; width: 8px; height: 1.1em; margin-left: 2px; vertical-align: text-bottom; background: var(--accent); animation: blink 1.1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.cards.services { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px !important; }
+.chips span { font-size: 13px; padding: 2px 10px; border-radius: 999px; background: var(--tag-bg); color: var(--fg); }
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .cursor { animation: none; } .reveal { opacity: 1; transform: none; transition: none; } }

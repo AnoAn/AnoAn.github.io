@@ -3,6 +3,8 @@ layout: post
 title: "Personaggi italiani noti di Istria, Quarnero e Dalmazia"
 date: 2022-08-10 12:00:00 +0100
 lang: it
+hidden: true
+sitemap: false
 categories: ["News"]
 tags: []
 ---
