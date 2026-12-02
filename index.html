@@ -12,43 +12,43 @@ title: Tiziano Suran
   </div>
 </section>
 
-<h2>How I work</h2>
-<div class="cards principles">
+<div class="code-card" aria-hidden="true">
+  <div class="code-bar"><span></span><span></span><span></span><em>ship.py</em></div>
+<pre><code><span class="k">from</span> team <span class="k">import</span> design, build, evaluate, deploy
+
+system = build(design(<span class="s">"LLM + ML"</span>), together=<span class="k">True</span>)
+report = evaluate(system, gold_set, hard_cases)
+
+<span class="k">if</span> report.measures_what_matters:
+    deploy(system, to=<span class="s">"production"</span>)<span class="cursor"></span></code></pre>
+</div>
+
+<h2>What I do</h2>
+<div class="cards services">
   <div class="card">
-    <h3>Hands-on tech lead</h3>
-    <p>I lead from inside the team. We shape the architecture together, and I still write code and see it through to deployment.</p>
+    <h3>LLM agents and RAG</h3>
+    <p>Tool-using agents and retrieval systems over real documents, designed with my team from architecture to deployment.</p>
   </div>
   <div class="card">
-    <h3>Production, not demos</h3>
-    <p>The systems I work on run for real users and real clients, with numbers that show what they deliver.</p>
+    <h3>Evaluation</h3>
+    <p>Gold sets, benchmarks and metrics that show whether an AI system really works before it reaches users.</p>
   </div>
   <div class="card">
-    <h3>Evaluation first</h3>
-    <p>Research trained me to question a good-looking result. Before a system ships, we test whether its metrics measure what matters.</p>
+    <h3>ML in production</h3>
+    <p>Classification and forecasting models running on enterprise infrastructure, taking over repetitive manual work.</p>
+  </div>
+  <div class="card">
+    <h3>Data platforms</h3>
+    <p>Pipelines, databases and APIs that keep models supplied with reliable data.</p>
   </div>
 </div>
 
-<h2>Selected work</h2>
+<h2>Featured project</h2>
 <div class="cards stack">
   <div class="card">
-    <p class="kicker">Client project &middot; enterprise consulting</p>
-    <h3>Accident report classification for a major energy operator</h3>
-    <p>Led the design and delivery of an AI system that assigns each accident report a category and a subcategory, fully replacing manual tagging. It runs on the client's own enterprise infrastructure, at 99% accuracy in production.</p>
-  </div>
-  <div class="card">
-    <p class="kicker">Personal project</p>
     <h3><a href="https://www.fabinsights.net/author/king/">FaB Insights</a></h3>
-    <p>A data platform I build and run for competitive Flesh and Blood TCG.</p>
-    <ul>
-      <li>Ingests about 5,000 matches a day through serverless Azure Functions into PostgreSQL, the largest open dataset for the game.</li>
-      <li>A read replica serves the public JSON API and scheduled snapshots, so reads never touch ingestion.</li>
-      <li>FaB Judge Companion (private beta): a tool-using RAG agent over the rules and card database (LangGraph, FastAPI, Azure OpenAI), evaluated with a gold set, RAGAS metrics and a benchmark of hard, community-debated rulings.</li>
-    </ul>
-  </div>
-  <div class="card">
-    <p class="kicker">Mamacrowd &middot; equity crowdfunding</p>
-    <h3>AI knowledge system</h3>
-    <p>Designed an AI-driven knowledge system that automated information management and customer interactions, cutting manual interventions by 50%.</p>
+    <p>A data platform I build and run for competitive Flesh and Blood TCG: about 5,000 matches a day, a public API, and FaB Judge Companion, an AI rules assistant in private beta, tested against the hardest community-debated rulings.</p>
+    <p class="chips"><span>Azure Functions</span><span>PostgreSQL</span><span>LangGraph</span><span>RAG evaluation</span></p>
   </div>
 </div>
 

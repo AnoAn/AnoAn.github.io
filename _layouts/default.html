@@ -32,6 +32,10 @@
     document.querySelectorAll('a[href^="http"]').forEach(function (a) {
       if (a.hostname !== location.hostname) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
     });
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.12 });
+      document.querySelectorAll('main .card, main .code-card').forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
+    }
   </script>
 </body>
 </html>
